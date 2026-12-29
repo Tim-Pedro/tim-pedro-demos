@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="uk">
+<head><meta name="author" content="Tim Pedro">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#f8f7f1">
+<meta name="description" content="Minimal на Подолі в Києві. Чоловічі стрижки, оформлення бороди й гоління. Ціни, роботи та вибір майстра.">
+<title>Minimal Barbershop — Київ, Поділ</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+<symbol id="star" viewBox="0 0 48 48"><path fill="currentColor" d="M24 0C25 18 30 23 48 24 30 25 25 30 24 48 23 30 18 25 0 24 18 23 23 18 24 0Z"/></symbol>
+<symbol id="mark" viewBox="0 0 50 54"><g stroke="currentColor" fill="none"><ellipse cx="25" cy="27" rx="23" ry="26"/><path d="M8 39h10M32 39h10M14 39V15l11 22 11-22v24M9 15h7l10 20 10-20h5M34 19v20" stroke-width="1.4"/></g></symbol>
+</svg>
+<header>
+<a class="brand" href="#top" aria-label="Minimal — на початок"><svg><use href="#mark"/></svg><span>Minimal<small>Barbershop</small></span></a>
+<nav id="nav"><a href="#about">Про нас</a><a href="#prices">Послуги</a><a href="#team">Майстри</a><a href="#works">Роботи</a><a href="#contacts">Контакти</a></nav>
+<a class="pill" href="#booking">Записатися <svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><i></i><i></i></button>
+</header>
+<main>
+<section class="hero">
+<div class="headline">
+<a href="#contacts">Київ, Поділ<br>вул. Спаська, 12</a>
+<h1>Minimal<span><svg><use href="#star"/></svg> Barbershop <svg><use href="#star"/></svg></span></h1>
+<div>Щодня<br>10:00 — 21:00</div>
+</div>
+<div class="triptych">
+<img src="assets/cover.jpg" alt="Барбер стриже ножицями">
+<div><img src="assets/7.webp" alt="Вінтажне крісло перед дзеркалом у барбершопі">
+<a href="#booking" class="pill light">Записатися онлайн <svg><use href="#arrow"/></svg></a></div>
+<img src="assets/4.webp" alt="Класична стрижка з укладкою та оформленою бородою">
+</div>
+</section>
+<section class="intro" id="about">
+<svg><use href="#star"/></svg>
+<h2>Барбершоп на Подолі</h2>
+<p>У Minimal ми починаємо з короткої розмови. Розкажіть, як ви носите волосся і скільки часу маєте на укладку вранці. Підберемо довжину й форму, з якими вам буде зручно щодня.</p>
+<a href="#prices" class="textlink">Послуги та ціни ↓</a>
+</section>
+<section class="split tint" id="prices">
+<img src="assets/hero.webp" alt="Класичне гоління" loading="lazy">
+<div><h2>Послуги й ціни</h2><div class="prices"></div></div>
+</section>
+<section class="block" id="team">
+<h2>Наші майстри</h2><div class="grid team"></div>
+</section>
+<section class="block tint" id="works"><h2>Роботи майстрів</h2><div class="grid gallery"></div></section>
+<section class="split" id="booking">
+<div><svg class="spark"><use href="#star"/></svg><h2>Запис онлайн</h2><p>Виберіть послугу та майстра. Вільний час узгодимо в Telegram.</p></div>
+<form><fieldset><legend>Послуга</legend></fieldset>
+<label for="master">Майстер</label><select id="master"><option value="any">Будь-який майстер</option></select>
+<button class="pill">Продовжити в Telegram <svg><use href="#arrow"/></svg></button>
+<small id="note">Демоверсія · Запис не надсилається</small></form>
+</section>
+</main>
+<footer id="contacts">
+<a class="brand" href="#top"><svg><use href="#mark"/></svg><span>Minimal<small>Barbershop</small></span></a>
+<div>Київ, Поділ<br>вул. Спаська, 12</div><div>Щодня<br>10:00 — 21:00</div>
+<div>+380 (00) 000 00 00<br>hello@minimal.example</div>
+<a href="#top" aria-label="На початок" class="up">↑</a>
+<small>Minimal Barbershop · Демонстраційний сайт з вигаданими даними</small>
+<small>Концепт · Tim Pedro</small></footer>
+<dialog><button class="close" aria-label="Закрити">×</button><div id="detail"></div></dialog>
+</body></html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="uk">
+<head><meta name="author" content="Tim Pedro">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f2ea"><meta name="robots" content="noindex,nofollow">
+<title>Urban Barbershop — стрижки та гоління на Подолі</title>
+<meta name="description" content="Барбершоп на Подолі в Києві. Подивіться роботи команди, виберіть стрижку або гоління та свого барбера.">
+<link rel="preload" href="assets/anton.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-9-9 9 9-9 9" stroke="currentColor" stroke-width="2.2" fill="none"/></symbol>
+<symbol id="logo" viewBox="0 0 46 40"><path fill="currentColor" d="M9 1H19L10 39H0zm13 0h10l-9 38H13zm13 0h10l-9 38H26z"/></symbol>
+</svg>
+<header>
+<a class="brand" href="#home"><svg><use href="#logo"/></svg>URBAN</a>
+<nav id="nav"><a href="#prices">Послуги</a><a href="#works">Роботи</a><a href="#team">Барбери</a><a href="#about">Про нас</a><a href="#contacts">Контакти</a></nav>
+<a class="btn dark" href="#booking">Записатися <svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-expanded="false" aria-label="Меню" aria-controls="nav"><i></i><i></i></button>
+</header>
+<main id="home">
+<section class="cover">
+<div class="copy">
+<a href="#contacts" class="location"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10Q21 15 12 23Q3 15 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>Київ, Поділ <i></i> вул. Спаська, 12</a>
+<h1>URBAN<span>BARBERSHOP</span></h1>
+<p>Чоловічі стрижки, фейди й класичне гоління.<br>Щодня з 10:00 до 21:00.</p>
+<div class="actions"><a class="btn" href="#booking">Записатися онлайн <svg><use href="#arrow"/></svg></a><a class="more" href="#prices">Послуги та ціни ↓</a></div>
+</div>
+<div class="feature">
+<div class="slides"><img class="active" src="assets/cover.jpg" alt="Барбер за роботою" fetchpriority="high"><img src="assets/second.jpg" alt="Деталі чоловічої стрижки"><img src="assets/8.webp" alt="Стрижка ножицями"></div>
+<svg class="seal" viewBox="0 0 140 140" aria-hidden="true">
+<defs><path id="circle" d="M70 70m-51 0a51 51 0 1 1 102 0a51 51 0 1 1-102 0"/></defs>
+<circle cx="70" cy="70" r="70" fill="var(--pop)"/>
+<text><textPath href="#circle" textLength="319">URBAN BARBERSHOP ✦ KYIV PODIL ✦ </textPath></text>
+<g transform="rotate(28 70 70)" fill="none" stroke="currentColor" stroke-width="5"><circle cx="54" cy="94" r="9"/><circle cx="86" cy="94" r="9"/><path d="M59 86L90 36M81 86L50 36"/></g></svg>
+<div class="slider"><span class="progress" aria-hidden="true"><i></i><i></i><i></i></span><button class="pause" aria-label="Призупинити карусель"></button></div>
+</div></section>
+<div class="ribbon" aria-hidden="true"><div>FADE ✳ HAIRCUT ✳ BEARD TRIM ✳ HOT SHAVE ✳ STYLING ✳ FADE ✳ HAIRCUT ✳ BEARD TRIM ✳ HOT SHAVE ✳ STYLING ✳ </div></div>
+<section class="split block" id="prices">
+<div><span class="tag">Прайс</span><h2>Послуги<br>та ціни</h2></div><div class="prices"></div>
+</section>
+<section class="block black" id="works"><span class="tag">Галерея</span><h2>Наші роботи</h2><div class="gallery grid"></div></section>
+<section class="block" id="team"><span class="tag">Команда</span><h2>Наші барбери</h2><div class="team grid"></div></section>
+<section class="split block black" id="about"><img src="assets/studio.jpg" loading="lazy" alt="Майстри за роботою в залі барбершопу"><div><span class="tag">Про нас</span><h2>На Спаській, 12</h2>
+<p>У нас три крісла й три майстри. Можна прийти з фото бажаної стрижки або просто розповісти, що хочеться змінити.</p>
+<p>Підберемо довжину під ваш тип волосся, оформимо бороду й покажемо, як укладати волосся вдома.</p>
+<a class="btn" href="#booking">Обрати час у Telegram <svg><use href="#arrow"/></svg></a></div></section>
+<section class="block split" id="booking"><div><span class="tag">Запис</span><h2>Запис онлайн</h2><p>Оберіть послугу й майстра, а дату та час узгодимо в Telegram.</p></div>
+<form><fieldset><legend>Послуга</legend></fieldset><label for="master">Барбер</label><select id="master"><option value="any">Будь-який майстер</option></select><button class="btn dark">Продовжити в Telegram <svg><use href="#arrow"/></svg></button><small id="note">Демоверсія · Запис не надсилається</small></form></section>
+</main>
+<footer class="black" id="contacts"><a class="brand" href="#home"><svg><use href="#logo"/></svg>URBAN</a><div>Київ, Поділ<br>вул. Спаська, 12</div><div>Щодня<br>10:00 – 21:00</div><div>+380 (00) 000 00 00<br>hello@urban.example</div><a class="up" href="#home" aria-label="Нагору">↑</a><small>URBAN · Демонстраційний сайт. Дані вигадані.</small><small>Концепт · Tim Pedro</small></footer>
+<dialog><button class="close" aria-label="Закрити">×</button><div id="detail"></div></dialog>
+</body></html>
